@@ -5,15 +5,15 @@ class SpikePythonRustApp < Formula
   homepage "https://github.com/turboBasic/spike-python-rust-app"
   license "MIT"
 
+  depends_on "python-matplotlib"
+  depends_on "python@3.15"
+
   on_macos do
     on_arm do
       url "https://github.com/turboBasic/spike-python-rust-app/releases/download/v0.1.1/spike-python-rust-app-aarch64-apple-darwin.tar.gz"
       sha256 "04032ffedf45cc166321694c78f3ba7b2814bd673c21328ddb66894f7ed2c21e"
     end
   end
-
-  depends_on "python@3.15"
-  depends_on "python-matplotlib"
 
   resource "click" do
     url "https://files.pythonhosted.org/packages/31/7d/164b7ffc8624fe9efb4221bf9af485d5c1e41b9ae118045d2b6dc5457d8b/click-8.5.1-py3-none-any.whl"
