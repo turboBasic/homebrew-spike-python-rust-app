@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.rb text
+*.md text
+*.yml text eol=lf
